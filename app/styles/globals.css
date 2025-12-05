@@ -1,0 +1,32 @@
+/* Dalam styles/globals.css */
+:root {
+  --bg-color: #e0e5ec; /* Latar belakang */
+  --primary-color: #2d58b4; /* Warna aksen/teks */
+  --shadow-light: #ffffff;
+  --shadow-dark: #a7a9ac;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--bg-color);
+  color: var(--primary-color);
+}
+
+.neumorphic-inset {
+  border-radius: 12px;
+  box-shadow: inset 5px 5px 10px var(--shadow-dark), 
+              inset -5px -5px 10px var(--shadow-light);
+}
+
+.neumorphic-outset {
+  border-radius: 12px;
+  box-shadow: 5px 5px 10px var(--shadow-dark), 
+              -5px -5px 10px var(--shadow-light);
+  transition: all 0.2s ease-in-out;
+}
+
+.neumorphic-outset:hover {
+  box-shadow: 2px 2px 5px var(--shadow-dark), 
+              -2px -2px 5px var(--shadow-light);
+}
